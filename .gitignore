@@ -1,0 +1,38 @@
+# ===== Umum =====
+*.log
+logs/
+*.local
+.DS_Store
+
+# ===== Backup konfigurasi lokal (berisi kredensial) =====
+_backup_config/
+
+# ===== Frontend (React/Vite) =====
+node_modules/
+dist/
+dist-ssr/
+
+# ===== Backend (Maven/Spring Boot) =====
+target/
+.mvn/wrapper/maven-wrapper.jar
+HELP.md
+
+# ===== Run logs =====
+run-logs/
+
+# ===== Editor / IDE =====
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.classpath
+.project
+.springBeans
+.sts4-cache
+
+# ===== Environment =====
+.env
+.env.*
+!.env.example
